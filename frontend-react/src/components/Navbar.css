@@ -1,0 +1,241 @@
+/* Navigation */
+.navbar {
+    background: rgba(10, 10, 10, 0.95) !important;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.8rem;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-right: 2rem;
+}
+
+.navbar-brand:hover {
+    text-decoration: none;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 13px;
+    margin: 0 8px;
+    padding: 8px 16px !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-primary);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--text-primary) !important;
+    background: rgba(0, 212, 255, 0.1);
+    transform: translateY(-1px);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 80%;
+}
+
+.navbar-toggler {
+    border: 1px solid var(--border-color);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: var(--neon-glow);
+}
+
+/* Button styling in navbar */
+.navbar-nav .btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    margin: 0 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 2px solid transparent;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.navbar-nav .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-nav .btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.3);
+    color: var(--text-secondary);
+}
+
+.navbar-nav .btn-outline-light:hover {
+    border-color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+.navbar-nav .btn-primary {
+    background: var(--gradient-primary);
+    border: none;
+    color: white;
+}
+
+.navbar-nav .btn-primary:hover {
+    background: var(--gradient-primary);
+    filter: brightness(1.2);
+}
+
+.navbar-nav .btn-danger {
+    background: linear-gradient(135deg, #ff4757, #ff3742);
+    border: none;
+    color: white;
+    min-width: 100px;
+    text-align: center;
+}
+
+.navbar-nav .btn-danger:hover {
+    background: linear-gradient(135deg, #ff3742, #ff4757);
+    filter: brightness(1.1);
+}
+
+/* Specific logout button styling */
+.logout-btn {
+    background: linear-gradient(135deg, #ff4757, #ff3742) !important;
+    border: none !important;
+    color: white !important;
+    min-width: 100px !important;
+    text-align: center !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    border-radius: 25px !important;
+    padding: 8px 20px !important;
+    transition: all 0.3s ease !important;
+    margin: 0 4px !important;
+    display: inline-block !important;
+    text-decoration: none !important;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #ff3742, #ff4757) !important;
+    filter: brightness(1.1) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 15px rgba(255, 71, 87, 0.3) !important;
+    color: white !important;
+}
+
+/* Navigation groups */
+.navbar-nav:first-child {
+    margin-right: 1rem;
+}
+
+.navbar-nav:nth-child(2) {
+    margin-right: 1rem;
+}
+
+/* Ensure user actions are always visible */
+.navbar-nav.ms-auto {
+    margin-left: auto !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* Responsive design */
+@media (max-width: 991.98px) {
+    .navbar-nav .nav-link {
+        margin: 4px 0;
+        padding: 12px 16px !important;
+        border-radius: 8px;
+    }
+    
+    .navbar-nav .btn {
+        margin: 4px 0;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .logout-btn {
+        width: 100% !important;
+        margin: 4px 0 !important;
+    }
+    
+    .navbar-nav:first-child,
+    .navbar-nav:nth-child(2) {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .navbar-brand {
+        margin-right: 0;
+    }
+    
+    .navbar-nav.ms-auto {
+        margin-left: 0 !important;
+        width: 100%;
+    }
+}
+
+/* Active state for current page */
+.navbar-nav .nav-link.active {
+    color: var(--text-primary) !important;
+    background: rgba(0, 212, 255, 0.15);
+}
+
+.navbar-nav .nav-link.active::after {
+    width: 80%;
+}
+
+/* Smooth transitions */
+.navbar-nav .nav-item {
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-item:hover {
+    transform: translateY(-1px);
+}
+
+/* Container spacing */
+.navbar .container {
+    max-width: 1400px;
+    padding: 0 20px;
+}
+
+/* Brand icon styling */
+.navbar-brand i {
+    font-size: 1.6rem;
+    margin-right: 8px;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

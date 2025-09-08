@@ -1,0 +1,331 @@
+/* Doctors Page Styles */
+
+.doctors-page {
+    padding: 2rem 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+.doctors-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+.doctors-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.doctors-header p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.1rem;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Doctor Cards - New Design */
+.doctor-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+/* Doctor Image Section */
+.doctor-image-section {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.doctor-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.doctor-card:hover .doctor-image {
+    transform: scale(1.05);
+}
+
+/* Specialty Tag */
+.specialty-tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    color: white;
+    padding: 0.45rem 0.9rem;
+    border-radius: 18px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* Doctor Info Section */
+.doctor-info-section {
+    padding: 0.3rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.doctor-name {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.15rem;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.doctor-specialty {
+    color: #00d4ff;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.doctor-experience {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.7rem;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Rating Section */
+.doctor-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-bottom: 0.2rem;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 1px;
+}
+
+.rating-stars i {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 0.65rem;
+    transition: color 0.2s ease;
+}
+
+.rating-stars i.filled {
+    color: #ffc107;
+    text-shadow: 0 0 5px rgba(255, 193, 7, 0.5);
+}
+
+.rating-text {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Doctor Description */
+.doctor-description {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.4;
+    margin-bottom: 0.25rem;
+    font-size: 0.65rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+/* Contact Details */
+.doctor-contact {
+    margin-bottom: 0.4rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-bottom: 0.12rem;
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+.contact-item i {
+    color: #00d4ff;
+    width: 10px;
+    font-size: 0.6rem;
+    opacity: 0.9;
+}
+
+/* Book Appointment Button */
+.book-appointment-btn {
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-top: auto;
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.3);
+    font-family: 'Poppins', sans-serif;
+}
+
+.book-appointment-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(0, 212, 255, 0.4);
+}
+
+.book-appointment-btn i {
+    font-size: 0.8rem;
+}
+
+/* Filter Section */
+.filter-section {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-bottom: 2rem;
+}
+
+.filter-section h3 {
+    color: white;
+    margin-bottom: 1rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.filter-options {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%);
+    color: white;
+    border-color: transparent;
+}
+
+/* Search Box */
+.search-box {
+    margin-bottom: 2rem;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 20px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    backdrop-filter: blur(10px);
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #00d4ff;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .doctors-header h1 {
+        font-size: 2rem;
+    }
+    
+    .doctor-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .doctor-image-section {
+        height: 150px;
+    }
+    
+    .filter-options {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .doctors-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .doctor-info-section {
+        padding: 1rem;
+    }
+    
+    .doctor-name {
+        font-size: 1.1rem;
+    }
+    
+    .book-appointment-btn {
+        padding: 10px 16px;
+        font-size: 0.8rem;
+    }
+}

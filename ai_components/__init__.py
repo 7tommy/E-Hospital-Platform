@@ -1,0 +1,1 @@
+# AI Components package for E-Hospital Platform 
